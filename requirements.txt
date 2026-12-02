@@ -38,6 +38,7 @@ qdrant-client>=1.7,<1.16
 # LLM Q&A
 ollama>=0.1.7          # Llama 2 via a local Ollama server
 langchain>=0.2
+langchain-core>=0.2
 langchain-community>=0.2
 langchain-google-genai>=1.0
 
