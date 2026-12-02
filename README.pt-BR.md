@@ -60,7 +60,7 @@ O arquivo `data/embedding_train.csv` (cerca de 66 MB) não é versionado. O scri
 
 ## Configuração
 
-Requer Python 3.10 ou superior e Google Chrome (para o scraping).
+Requer Python 3.10 a 3.12 (desenvolvido no 3.12; alguns pacotes científicos podem ainda não ter versão para Pythons mais novos) e Google Chrome (para o scraping).
 
 ```bash
 python -m venv .venv

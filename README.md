@@ -60,7 +60,7 @@ flowchart LR
 
 ## Setup
 
-Requires Python 3.10 or later and Google Chrome (for scraping).
+Requires Python 3.10 to 3.12 (developed on 3.12; some scientific packages may not ship wheels for newer versions yet) and Google Chrome (for scraping).
 
 ```bash
 python -m venv .venv
