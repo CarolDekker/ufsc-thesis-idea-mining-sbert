@@ -1,0 +1,45 @@
+# Configuration
+python-dotenv>=1.0
+
+# Data handling
+numpy>=1.24
+pandas>=2.0
+openpyxl>=3.1          # pandas read_excel / to_excel (.xlsx)
+chardet>=5.0
+tqdm>=4.65
+
+# Web scraping (Selenium Manager, bundled since 4.6, downloads chromedriver)
+selenium>=4.11
+psutil>=5.9
+
+# Embeddings (SBERT)
+sentence-transformers>=2.2
+
+# Clustering, evaluation and visualization
+# scikit-learn < 1.7: the clustering script still uses TSNE(n_iter=...)
+scikit-learn>=1.2,<1.7
+pyod>=1.1
+yellowbrick>=1.5
+prince>=0.13
+shap>=0.42
+lightgbm>=4.0
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.15
+networkx>=3.1
+wordcloud>=1.9
+nltk>=3.8
+
+# Vector database
+# < 1.16: QdrantClient.search() (used here and by LangChain's Qdrant wrapper)
+# was removed in newer client releases
+qdrant-client>=1.7,<1.16
+
+# LLM Q&A
+ollama>=0.1.7          # Llama 2 via a local Ollama server
+langchain>=0.2
+langchain-community>=0.2
+langchain-google-genai>=1.0
+
+# Notebook
+jupyter>=1.0

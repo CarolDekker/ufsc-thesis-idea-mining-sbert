@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local browser drivers (Selenium Manager downloads them automatically)
+chromedriver*
+
+# Large / private / regenerable data
+data/embedding_train.csv
+*.xlsx
+
+# Runtime logs and scratch outputs
+*.log
+data/failed_updates.json
