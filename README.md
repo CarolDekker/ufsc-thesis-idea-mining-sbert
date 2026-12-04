@@ -123,7 +123,3 @@ Run every script **from the repository root**: all file paths are relative to it
 - Code comments and some chart labels are in Portuguese, as in the original thesis.
 - The K-Means and semantic search sections are adapted from the article "Mastering Customer Segmentation with LLM" (Towards Data Science); the notebook follows the LangChain RAG tutorial.
 - Scraped content belongs to its original publishers and is included for research purposes only.
-
-## License
-
-[MIT](LICENSE)

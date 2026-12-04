@@ -123,7 +123,3 @@ Execute todos os scripts **a partir da raiz do repositório**: os caminhos de ar
 - Os comentários do código e parte dos rótulos dos gráficos estão em português, como no TCC original.
 - As seções de K-Means e busca semântica foram adaptadas do artigo "Mastering Customer Segmentation with LLM" (Towards Data Science); o notebook segue o tutorial de RAG do LangChain.
 - O conteúdo coletado pertence aos editores originais e está incluído apenas para fins de pesquisa.
-
-## Licença
-
-[MIT](LICENSE)
